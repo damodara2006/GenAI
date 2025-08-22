@@ -1,12 +1,67 @@
-# React + Vite
+# ChatBot Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple React chatbot powered by OpenAI's GPT models.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Real-time chat interface
+- OpenAI GPT integration
+- Message history
+- Keyboard support (Enter to send)
 
-## Expanding the ESLint configuration
+## Requirements
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Node.js (14+)
+- OpenAI API key
+
+## Setup
+
+1. **Install dependencies**
+   ```bash
+   npm install
+   ```
+
+2. **Add your OpenAI API key**
+   
+   Create a `.env` file:
+   ```
+   VITE_APP_OPEN_API_KEY=your_api_key_here
+   ```
+
+3. **Run the app**
+   ```bash
+   npm run dev
+   ```
+
+Open `http://localhost:5173` in your browser.
+
+
+### Docker
+I have also made this chatbot as a docker container
+
+**Build docker contaier**
+ ```
+ docker build -t chatbot-genai .
+ ```
+
+**Run docker container**
+```
+  docker run -it -p 5173:5173 chatbot-genai
+``` 
+
+## Usage
+
+1. Type your message in the input field
+2. Press Enter or click Send
+3. View the AI response
+4. Continue chatting!
+
+## Common Issues
+
+- **API key not working**: Check your OpenAI API key and account credits
+- **App won't start**: Make sure you've installed dependencies with `npm install`
+- **No response from bot**: Verify your `.env` file has the correct API key
+
+## Tech Stack
+
+React, Vite, OpenAI API
